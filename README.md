@@ -1,16 +1,24 @@
-## Hi there 👋
+# Olá, eu sou a Daniella 
 
-<!--
-**daniella200-ops/daniella200-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência de Dados
 
-Here are some ideas to get you started:
+ Interessada em Desenvolvimento Frontend
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Atualmente estudando:
+- HTML
+- CSS
+- JavaScript
+- Python
+- SQL
+- Java
+
+ Buscando oportunidades para desenvolver minhas habilidades em tecnologia e desenvolvimento de software.
+
+## Sobre mim
+
+Tenho experiência profissional em tecnologia e processos de negócio, atuando com sistemas corporativos, análise de processos e documentação funcional. Atualmente busco ampliar meus conhecimentos em desenvolvimento web por meio de estudos e projetos práticos.
+
+## Contato
+
+- GitHub: https://github.com/daniella200-ops
+-LinkedIn: https://www.linkedin.com/in/daniella-rosa-gomes-b71967117/
